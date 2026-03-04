@@ -19,8 +19,8 @@ Proje **Feature-Based** mimari kullanır:
   Tüm zeka (useShifts, useDashboardLogic) özel hook'lardadır.
 - **`components/`**: performanslı (Virtualization) bileşenler.1000 personelli bir veri seti olduğu senaryoda bunların
   hepsini DOM'a basmak sayfayı kaydırırken takılmalara yol açacağı için Virtual Scrolling optimizasyonunu entegre ettik.
-- Mevcut case küçük ölçekli olduğu için "Props + Custom Hook" yapısı kullanılmıştır. Ancak sayfalar artar ise ve ihtiyaç
-  duyulur ise şu an shifts, users ve updateShift gibi verileri Dashboard -> Modal -> ShiftForm gibi katmanlar arasında sürekli elden ele (props) taşıyoruz. Bunları Context kullanarakta ShiftForm veya bir başka sayfaya bu veriyi direkt "havadan" (Context'ten) çektirebiliriz.
+- Mevcut case küçük ölçekli olduğu için "Props + Custom Hook" yapısı kullanılmıştır. Shifts, users ve updateShift gibi verileri Dashboard -> Modal -> ShiftForm
+  gibi katmanlar arasında sürekli elden ele (props) taşıyoruz. Ancak sayfalar artar ve ihtiyaç duyulur ise bunları Context kullanarakta ShiftForm veya bir başka sayfaya bu veriyi direkt Context'ten çektirebiliriz.
 
 ## ⚡ Özellikler
 
@@ -88,10 +88,10 @@ Proje **Feature-Based** mimari kullanır:
 - Yönetici gelen vardiya taleplerini onaylayabilir ya da rededebilir.
 - Yönetici gelen vardiya taleplerinin zamanlamasını güncelleyebilir.
 - Yönetici takvimde boş kalan alanları kişilere vardiya olarak atayabilir.
+- Çalışanlar kesişen saat dilimlerinde vardiya giremez.
 - Aynı zaman dilimine ya da saat bazlı çakışmalar olan vardiya taleplerinde yönetici isterse birini onaylar diğer kesişen vardiyalar otomatik iptal edilir.
 - Ya da aynı senaryoda yönetici istekte bulunan çalışanların vardiyalarını uygun şekilde ayarlayarak onaylayabilir.
-- Haftalık 45 saatin üzerinde vardiya talabinde bulunulamaz.
-- Bulunmak istediğinde onaylamayıp uyarı veriyoruz.
+- Haftalık 45 saatin üzerinde vardiya talabinde bulunmak istediğinde onaylamayıp uyarı veriyoruz.
 - Günlük 12 saatin üzerindeki vardiya taleplerini ihlal olarak yöneticiye bildirmekteyiz.
 - Aynı alandan çalışanlarda kişisel analizlerini takip edebilir.
 - Yönetici bu alandan genel çalışanların analizlerini inceleyebilir.
