@@ -1,0 +1,90 @@
+{
+  "users": [
+    {
+      "id": "u1",
+      "name": "Ahmet Yılmaz",
+      "role": "staff"
+    },
+    {
+      "id": "u2",
+      "name": "Ayşe Demir",
+      "role": "admin"
+    },
+    {
+      "id": "u3",
+      "name": "Mehmet Kaya",
+      "role": "staff"
+    },
+    {
+      "id": "u4",
+      "name": "Zeynep Çelik",
+      "role": "staff"
+    }
+  ],
+  "shifts": [
+    {
+      "id": "101",
+      "userId": "u1",
+      "userName": "Ahmet Yılmaz",
+      "title": "Sabah Vardiyası",
+      "start": "2026-03-02T08:00:00Z",
+      "end": "2026-03-02T16:00:00Z",
+      "status": "approved"
+    },
+    {
+      "id": "102",
+      "userId": "u3",
+      "userName": "Mehmet Kaya",
+      "title": "Akşam Mesaisi",
+      "start": "2026-03-02T16:00:00Z",
+      "end": "2026-03-03T00:00:00Z",
+      "status": "approved"
+    },
+    {
+      "id": "103",
+      "userId": "u4",
+      "userName": "Zeynep Çelik",
+      "title": "Gece Nöbeti",
+      "start": "2026-03-03T00:00:00Z",
+      "end": "2026-03-03T08:00:00Z",
+      "status": "approved"
+    },
+    {
+      "userId": "u1",
+      "userName": "Ahmet Yılmaz",
+      "date": "2026-03-04",
+      "startTime": "11:00",
+      "endTime": "14:30",
+      "status": "approved",
+      "title": "Genel Vardiya",
+      "start": "2026-03-04 11:00:00",
+      "end": "2026-03-04 14:30:00",
+      "id": "9643"
+    },
+    {
+      "id": "fac8",
+      "userId": "u1",
+      "userName": "Ahmet Yılmaz",
+      "date": "2026-03-04",
+      "startTime": "10:30",
+      "endTime": "15:30",
+      "status": "cancelled",
+      "title": "[İPTAL] Genel Vardiya",
+      "start": "2026-03-04 10:30:00",
+      "end": "2026-03-04 15:30:00"
+    },
+    {
+      "id": "1ac8",
+      "userId": "u3",
+      "userName": "Mehmet Kaya",
+      "date": "2026-03-03",
+      "startTime": "13:30",
+      "endTime": "17:00",
+      "status": "approved",
+      "title": "Genel Vardiya",
+      "start": "2026-03-03 13:30:00",
+      "end": "2026-03-03 17:00:00"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
